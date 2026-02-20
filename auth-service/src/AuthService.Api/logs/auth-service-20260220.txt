@@ -306,3 +306,7 @@ System.Security.Cryptography.CryptographicException: Error occurred during a cry
    at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyBase.CreateEncryptor()
    at Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver.CanCreateAuthenticatedEncryptor(IKey key)
 [2026-02-20 16:19:02 INF] API de AuthService está ejecutándose en http://localhost:5074. Endpoint de salud: http://localhost:5074/api/v1/health {"SourceContext":"Program"}
+[2026-02-20 16:28:44 INF] Verificando conexión a la base de datos... {"SourceContext":"Program"}
+[2026-02-20 16:28:45 INF] Base de datos lista. Ejecutando datos semilla... {"SourceContext":"Program"}
+[2026-02-20 16:28:45 INF] Inicialización de base de datos completada exitosamente {"SourceContext":"Program"}
+[2026-02-20 16:28:45 INF] API de AuthService está ejecutándose en http://localhost:5074. Endpoint de salud: http://localhost:5074/api/v1/health {"SourceContext":"Program"}
